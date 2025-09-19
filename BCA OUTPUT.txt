@@ -1,0 +1,37 @@
+Welcome to the Virtual Kitchen Assistant!
+
+What would you like to do?
+1. Show all recipes
+2. Get a recipe
+3. Exit
+Enter your choice (1/2/3): 1
+Available recipes:
+- pasta
+- omelette
+
+What would you like to do?
+1. Show all recipes
+2. Get a recipe
+3. Exit
+Enter your choice (1/2/3): 2
+Enter the recipe name: pasta
+
+Recipe for Pasta:
+Ingredients:
+- pasta
+- tomato sauce
+- olive oil
+- garlic
+
+Steps:
+1. Boil water and cook pasta for 8-10 minutes.
+2. Heat olive oil and garlic in a pan.
+3. Add tomato sauce and simmer for 5 minutes.
+4. Mix pasta with sauce and serve.
+
+What would you like to do?
+1. Show all recipes
+2. Get a recipe
+3. Exit
+Enter your choice (1/2/3): 3
+Goodbye! Happy cooking!

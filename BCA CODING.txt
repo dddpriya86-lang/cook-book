@@ -1,0 +1,63 @@
+# Virtual Kitchen Assistant - Simple Cookbook
+
+recipes = {
+    "pasta": {
+        "ingredients": ["pasta", "tomato sauce", "olive oil", "garlic"],
+        "steps": [
+            "Boil water and cook pasta for 8-10 minutes.",
+            "Heat olive oil and garlic in a pan.",
+            "Add tomato sauce and simmer for 5 minutes.",
+            "Mix pasta with sauce and serve."
+        ]
+    },
+    "omelette": {
+        "ingredients": ["eggs", "salt", "pepper", "butter"],
+        "steps": [
+            "Crack eggs into a bowl and whisk with salt and pepper.",
+            "Heat butter in a pan over medium heat.",
+            "Pour eggs into the pan and cook until set.",
+            "Fold omelette and serve."
+        ]
+    }
+}
+
+def show_recipes():
+    print("Available recipes:")
+    for recipe in recipes:
+        print("-", recipe)
+
+def get_recipe(name):
+    recipe = recipes.get(name)
+    if recipe:
+        print(f"\nRecipe for {name.capitalize()}:")
+        print("Ingredients:")
+        for i in recipe["ingredients"]:
+            print("-", i)
+        print("\nSteps:")
+        for idx, step in enumerate(recipe["steps"], 1):
+            print(f"{idx}. {step}")
+    else:
+        print("Sorry, recipe not found.")
+
+def main():
+    print("Welcome to the Virtual Kitchen Assistant!")
+    while True:
+        print("\nWhat would you like to do?")
+        print("1. Show all recipes")
+        print("2. Get a recipe")
+        print("3. Exit")
+        choice = input("Enter your choice (1/2/3): ")
+        
+        if choice == "1":
+            show_recipes()
+        elif choice == "2":
+            name = input("Enter the recipe name: ").lower()
+            get_recipe(name)
+        elif choice == "3":
+            print("Goodbye! Happy cooking!")
+            break
+        else:
+            print("Invalid choice. Try again.")
+
+if __name__ == "__main__":
+    main()
